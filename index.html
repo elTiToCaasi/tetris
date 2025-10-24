@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tetris</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <div class="left">
+      <canvas id="board" width="300" height="600"></canvas>
+      <div id="overlay" class="overlay hidden"></div>
+    </div>
+    <aside class="sidebar">
+      <h1>Tetris</h1>
+      <div class="stats">
+        <div><span>Puntuación</span><strong id="score">0</strong></div>
+        <div><span>Líneas</span><strong id="lines">0</strong></div>
+        <div><span>Nivel</span><strong id="level">1</strong></div>
+        <div><span>Desbordes (Top Outs)</span><strong id="topouts">0</strong></div>
+      </div>
+      <div class="next">
+        <span>Siguiente</span>
+        <canvas id="next" width="120" height="120"></canvas>
+      </div>
+      <div class="controls">
+        <button id="pauseBtn">Pausa</button>
+        <button id="restartBtn">Reiniciar</button>
+      </div>
+      <div class="help">
+        <p>
+          Izquierda/Derecha: Mover<br/>
+          Abajo: Caída suave<br/>
+          Arriba: Rotar<br/>
+          Espacio: Caída fuerte<br/>
+          P: Pausar, R: Reiniciar
+        </p>
+      </div>
+    </aside>
+  </div>
+  <script src="main.js"></script>
+  </body>
+  </html>
